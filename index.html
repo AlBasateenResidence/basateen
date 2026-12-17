@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>البساتين ريزيدنس | Al Basateen Residence</title>
+<meta name="description" content="البساتين ريزيدنس - شقق سكنية جاهزة للتملك في تبوك، حي الرواد">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2342;--navy2:#12355C;--teal:#48A4B5;--cyan:#5FD6E0;--light:#F3F9FA;--muted:#4F7C8A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,Tahoma,Arial,sans-serif;background:var(--light);color:var(--navy);min-height:100vh;display:flex;flex-direction:column}
+button{font-family:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;gap:10px;flex-wrap:wrap;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;line-height:1.2}
+.brand img{height:40px;display:none}
+.brand small{display:block;font-weight:400;font-size:11px;color:var(--cyan)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;border:none;color:#CFE7EC;font-size:14px;padding:7px 14px;border-radius:20px}
+nav button.on{background:var(--teal);color:var(--navy);font-weight:700}
+main{flex:1}
+.pg{display:none}.pg.on{display:block}
+.hero{position:relative;color:#fff;padding:70px 22px 50px;background:var(--navy2) center/cover no-repeat;min-height:56vh;display:flex;flex-direction:column;justify-content:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,35,66,.92),rgba(10,35,66,.35))}
+.hero>*{position:relative;max-width:1100px;width:100%;margin:0 auto}
+.hero h1{font-size:clamp(28px,6vw,46px);font-weight:700}
+.hero p{color:var(--cyan);font-size:clamp(15px,3vw,19px);margin:4px auto 18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chips span{background:rgba(95,214,224,.15);border:1px solid var(--teal);font-size:13px;padding:5px 12px;border-radius:16px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.cta button{font-size:15px;font-weight:700;border-radius:24px;padding:11px 22px}
+.b1{background:var(--cyan);color:var(--navy);border:none}
+.b2{background:transparent;color:#fff;border:1px solid var(--cyan)}
+.sec{max-width:1100px;margin:0 auto;padding:26px 18px}
+.sec h2{font-size:24px;margin-bottom:2px}
+.sub{font-size:14px;color:var(--muted);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.grid button{border:none;padding:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#DCEAEE}
+.grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.grid button:hover img{transform:scale(1.05)}
+.more{text-align:center;margin-top:16px}
+.more button{background:var(--navy);color:#fff;border:none;border-radius:22px;padding:10px 22px;font-size:14px;font-weight:700}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.vc{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #D3ECF1}
+.vc video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.vc h3{font-size:17px;padding:12px 14px 14px}
+.map{width:100%;height:360px;border:0;border-radius:14px;margin-bottom:14px}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:14px}
+.times div{background:var(--navy);color:#fff;border-radius:14px;padding:12px 14px;font-size:14px}
+.times b{display:block;color:var(--cyan);font-size:18px}
+.gmap{display:inline-block;background:var(--teal);color:var(--navy);font-weight:700;padding:10px 20px;border-radius:22px;text-decoration:none}
+.msg{color:var(--muted);font-size:14px;padding:20px 0;text-align:center}
+footer{background:var(--navy);color:#CFE7EC;font-size:13px;padding:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--cyan);text-decoration:none}
+.wa{position:fixed;left:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:60}
+.lb{display:none;position:fixed;inset:0;background:rgba(5,18,36,.95);z-index:100;align-items:center;justify-content:center;flex-direction:column;touch-action:pan-y}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:80vh;border-radius:8px;object-fit:contain}
+.lb .ctl{display:flex;gap:14px;align-items:center;margin-top:14px;color:#fff;font-size:14px}
+.lb .ctl button,.lb .x{background:var(--navy2);color:#fff;border:1px solid var(--teal);border-radius:20px;padding:8px 16px;font-size:14px}
+.lb .x{position:absolute;top:14px;left:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand"><img id="logo" src="logo.png" alt="" onload="this.style.display='block'"><div>البساتين ريزيدنس<small>Al Basateen Residence</small></div></div>
+  <nav id="nav">
+    <button data-p="home" class="on">الرئيسية</button>
+    <button data-p="photos">الصور</button>
+    <button data-p="videos">الفيديوهات</button>
+    <button data-p="location">الموقع</button>
+  </nav>
+</header>
+
+<main>
+  <section class="pg on" id="p-home">
+    <div class="hero" id="hero">
+      <h1>البساتين ريزيدنس</h1>
+      <p>بيتك الجديد.. بداية أجمل لحياتك</p>
+      <div class="chips"><span>5 غرف وصالة</span><span>جاهزة للسكن</span><span>إفراغ فوري</span><span>مصعد</span><span>مواقف سيارات</span></div>
+      <div class="cta"><button class="b1" data-go="photos">تصفح الصور</button><button class="b2" data-go="videos">شاهد الفيديو</button></div>
+    </div>
+    <div class="sec">
+      <h2>من داخل المشروع</h2><div class="sub">لقطات من الشقق والتشطيبات</div>
+      <div class="grid" id="homeGrid"><div class="msg">جاري التحميل...</div></div>
+      <div class="more"><button data-go="photos">كل الصور</button></div>
+    </div>
+  </section>
+
+  <section class="pg" id="p-photos">
+    <div class="sec">
+      <h2>معرض الصور</h2><div class="sub">اضغط على أي صورة للتكبير، وقلّب بالأسهم أو بالسحب</div>
+      <div class="grid" id="allGrid"><div class="msg">جاري التحميل...</div></div>
+    </div>
+  </section>
+
+  <section class="pg" id="p-videos">
+    <div class="sec">
+      <h2>الفيديوهات</h2><div class="sub">جولات حقيقية داخل المشروع</div>
+      <div class="vids" id="vids"><div class="msg">جاري التحميل...</div></div>
+    </div>
+  </section>
+
+  <section class="pg" id="p-location">
+    <div class="sec">
+      <h2>الموقع</h2><div class="sub">تبوك – حي الرواد</div>
+      <iframe class="map" id="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="times">
+        <div><b>4 دقائق</b>بوليفارد سيتي ووك</div>
+        <div><b>5 دقائق</b>بنده</div>
+        <div><b>7 دقائق</b>المطار</div>
+        <div><b>12 دقيقة</b>جامعة تبوك</div>
+      </div>
+      <a class="gmap" id="gmap" target="_blank" rel="noopener">افتح في خرائط جوجل</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>المبيعات: <a id="salesLink"></a> · الاستفسارات: <a id="infoLink"></a></span>
+  <span id="licenses"></span>
+  <span>شركة الأولى الشمالية للتطوير العقاري</span>
+</footer>
+
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z" fill="#fff"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.8 1.6 2 2.6 2.4.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .3 0 1.1-.6 1.6-.5.5-1.5.8-2.4.6-1.6-.4-3.5-1.7-4.6-3.3-.9-1.2-1.4-2.7-.6-4.1z" fill="#25D366"/></svg>
+</a>
+
+<div class="lb" id="lb">
+  <button class="x" id="lbClose">إغلاق ✕</button>
+  <img id="lbImg" alt="">
+  <div class="ctl"><button id="lbPrev">السابق</button><span id="lbCount"></span><button id="lbNext">التالي</button></div>
+</div>
+
+<script>
+/* ===================== الإعدادات ===================== */
+const CONFIG = {
+  owner: "kaled6235",        // اسم حسابك على GitHub
+  repo: "basateen",          // اسم الـ repository
+  branch: "main",
+  photosFolder: "photos",
+  videosFolder: "videos",
+  homeCount: 6,              // عدد الصور في الصفحة الرئيسية
+  videoTitles: {             // اسم ملف الفيديو : العنوان اللي يظهر
+    "tour-full.mp4": "جولة في الموقع والمشروع",
+    "apartment-tour.mp4": "جولة داخل الشقة"
+  },
+  sales: "0550100047",
+  info: "0533336060",
+  whatsapp: "966550100047",
+  lat: 28.358444, lng: 36.562444,
+  adLicense: "",             // رقم ترخيص الإعلان (بعد التأكد)
+  falLicense: ""             // رقم رخصة فال (بعد التأكد)
+};
+/* ===================================================== */
+
+const IMG = /\.(jpe?g|png|webp|gif)$/i, VID = /\.(mp4|webm|mov)$/i;
+let photos = [];
+
+async function list(folder){
+  const url = `https://api.github.com/repos/${CONFIG.owner}/${CONFIG.repo}/contents/${folder}?ref=${CONFIG.branch}`;
+  const r = await fetch(url);
+  if (r.status === 404) return [];
+  if (!r.ok) throw new Error(r.status);
+  const d = await r.json();
+  return d.filter(f => f.type === "file").sort((a,b) => a.name.localeCompare(b.name, undefined, {numeric:true}));
+}
+
+function fill(el, arr){
+  el.innerHTML = "";
+  if (!arr.length){ el.innerHTML = '<div class="msg">لا توجد صور بعد</div>'; return; }
+  arr.forEach((p, i) => {
+    const b = document.createElement("button");
+    b.innerHTML = `<img src="${p}" alt="صورة ${i+1}" loading="lazy">`;
+    b.onclick = () => openLb(i);
+    el.appendChild(b);
+  });
+}
+
+async function loadPhotos(){
+  try{
+    const files = await list(CONFIG.photosFolder);
+    photos = files.filter(f => IMG.test(f.name)).map(f => encodeURI(f.path));
+    fill(document.getElementById("allGrid"), photos);
+    fill(document.getElementById("homeGrid"), photos.slice(0, CONFIG.homeCount));
+  }catch(e){
+    const m = '<div class="msg">تعذر تحميل الصور حالياً، حاول مرة أخرى بعد قليل</div>';
+    document.getElementById("allGrid").innerHTML = m;
+    document.getElementById("homeGrid").innerHTML = m;
+  }
+}
+
+async function loadVideos(){
+  const box = document.getElementById("vids");
+  try{
+    const files = await list(CONFIG.videosFolder);
+    const names = files.map(f => f.name);
+    const vids = files.filter(f => VID.test(f.name));
+    box.innerHTML = "";
+    if (!vids.length){ box.innerHTML = '<div class="msg">لا توجد فيديوهات بعد</div>'; return; }
+    vids.forEach(v => {
+      const base = v.name.replace(/\.[^.]+$/, "");
+      const poster = ["jpg","jpeg","png","webp"].map(x => base + "." + x).find(n => names.includes(n));
+      const title = CONFIG.videoTitles[v.name] || base.replace(/[-_]/g, " ");
+      const d = document.createElement("div");
+      d.className = "vc";
+      d.innerHTML = `<video controls preload="metadata" playsinline ${poster ? `poster="${encodeURI(CONFIG.videosFolder + "/" + poster)}"` : ""} src="${encodeURI(v.path)}"></video><h3>${title}</h3>`;
+      box.appendChild(d);
+    });
+  }catch(e){
+    box.innerHTML = '<div class="msg">تعذر تحميل الفيديوهات حالياً، حاول مرة أخرى بعد قليل</div>';
+  }
+}
+
+/* ===== عارض الصور ===== */
+const lb = document.getElementById("lb"), lbImg = document.getElementById("lbImg"), lbCount = document.getElementById("lbCount");
+let cur = 0;
+function show(){ lbImg.src = photos[cur]; lbCount.textContent = (cur+1) + " / " + photos.length; }
+function openLb(i){ cur = i; show(); lb.classList.add("on"); }
+function closeLb(){ lb.classList.remove("on"); }
+function next(){ cur = (cur + 1) % photos.length; show(); }
+function prev(){ cur = (cur - 1 + photos.length) % photos.length; show(); }
+document.getElementById("lbClose").onclick = closeLb;
+document.getElementById("lbNext").onclick = next;
+document.getElementById("lbPrev").onclick = prev;
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("on")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") next();
+  if (e.key === "ArrowRight") prev();
+});
+let sx = 0;
+lb.addEventListener("touchstart", e => sx = e.touches[0].clientX, {passive:true});
+lb.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) (dx < 0 ? next : prev)(); });
+
+/* ===== الصفحات الداخلية ===== */
+function go(p){
+  document.querySelectorAll(".pg").forEach(s => s.classList.toggle("on", s.id === "p-" + p));
+  document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.p === p));
+  if (location.hash !== "#" + p) history.replaceState(null, "", "#" + p);
+  window.scrollTo({top:0});
+}
+document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => go(b.dataset.p));
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => go(b.dataset.go));
+window.addEventListener("hashchange", () => go(location.hash.slice(1) || "home"));
+
+/* ===== تجهيز البيانات ===== */
+const img = new Image();
+img.onload = () => document.getElementById("hero").style.backgroundImage = "url(cover.jpg)";
+img.src = "cover.jpg";
+const s = document.getElementById("salesLink"); s.textContent = CONFIG.sales; s.href = "tel:" + CONFIG.sales;
+const n = document.getElementById("infoLink"); n.textContent = CONFIG.info; n.href = "tel:" + CONFIG.info;
+document.getElementById("wa").href = "https://wa.me/" + CONFIG.whatsapp;
+document.getElementById("map").src = `https://maps.google.com/maps?q=${CONFIG.lat},${CONFIG.lng}&z=15&output=embed`;
+document.getElementById("gmap").href = `https://www.google.com/maps?q=${CONFIG.lat},${CONFIG.lng}`;
+const lic = [];
+if (CONFIG.adLicense) lic.push("ترخيص الإعلان: " + CONFIG.adLicense);
+if (CONFIG.falLicense) lic.push("رخصة فال: " + CONFIG.falLicense);
+document.getElementById("licenses").textContent = lic.join(" · ");
+
+const start = location.hash.slice(1);
+if (["home","photos","videos","location"].includes(start)) go(start);
+loadPhotos();
+loadVideos();
+</script>
+</body>
+</html>
